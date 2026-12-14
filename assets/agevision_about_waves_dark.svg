@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="abGlowTRD" cx="88%" cy="8%" r="40%">
+      <stop offset="0%" stop-color="#532B93" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#2D1B54" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#171325" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="abGlowBRD" cx="85%" cy="92%" r="44%">
+      <stop offset="0%" stop-color="#4A2484" stop-opacity="0.30"/>
+      <stop offset="58%" stop-color="#281847" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#171325" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="abWaveTopD" x1="40%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#261A42" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#3E256D" stop-opacity="0.46"/>
+    </linearGradient>
+    <linearGradient id="abWaveBotD" x1="30%" y1="70%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22183B" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#35205C" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#4A2B80" stop-opacity="0.52"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#171325"/>
+  <rect width="1600" height="1000" fill="url(#abGlowTRD)"/>
+  <rect width="1600" height="1000" fill="url(#abGlowBRD)"/>
+  <path d="M 960 -20 C 1105 64, 1255 152, 1415 152 C 1510 152, 1575 112, 1620 80 L 1620 -20 Z" fill="url(#abWaveTopD)" opacity="0.62"/>
+  <path d="M 760 1015 C 950 960, 1135 886, 1320 848 C 1455 820, 1550 784, 1620 742 L 1620 1015 Z" fill="url(#abWaveBotD)" opacity="0.66"/>
+  <path d="M 1040 1015 C 1200 974, 1360 924, 1500 882 C 1555 865, 1595 848, 1620 830 L 1620 1015 Z" fill="url(#abWaveBotD)" opacity="0.52"/>
+</svg>

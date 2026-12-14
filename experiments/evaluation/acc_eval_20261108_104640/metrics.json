@@ -1,0 +1,912 @@
+{
+  "metadata": {
+    "evaluation_id": "acc_eval_20261108_104640",
+    "timestamp": "2026-11-08 12:33:54",
+    "models_evaluated": {
+      "age_gender_production": "models/faceage_dino_fp32.onnx (AG-35A)",
+      "emotion_production": "models/emotion/emotion_model.keras (AG-44B)",
+      "face_detector": "models/face_detection_yunet_2023mar.onnx"
+    },
+    "validation_split_path": "results/dataset_split.npz",
+    "random_seed": 42,
+    "bootstrap_resamples": 1000
+  },
+  "phase1_offline_validation": {
+    "full_validation_N3556": {
+      "name": "Full Validation Set (N=3,556)",
+      "sample_count": 3556,
+      "gender": {
+        "accuracy_pct": 96.57,
+        "accuracy_95ci": [
+          95.951,
+          97.188
+        ],
+        "balanced_accuracy_pct": 96.56,
+        "balanced_accuracy_95ci": [
+          95.943,
+          97.179
+        ],
+        "macro_f1_pct": 96.56,
+        "macro_f1_95ci": [
+          95.937,
+          97.178
+        ],
+        "confusion_matrix": {
+          "layout": "rows=True [Male, Female], cols=Pred [Male, Female]",
+          "matrix": [
+            [
+              1796,
+              62
+            ],
+            [
+              60,
+              1638
+            ]
+          ]
+        },
+        "male": {
+          "precision": 0.9677,
+          "recall": 0.9666,
+          "f1": 0.9672
+        },
+        "female": {
+          "precision": 0.9635,
+          "recall": 0.9647,
+          "f1": 0.9641
+        }
+      },
+      "age": {
+        "mae": 3.039,
+        "mae_95ci": [
+          2.938,
+          3.14
+        ],
+        "rmse": 4.381,
+        "rmse_95ci": [
+          4.118,
+          4.743
+        ],
+        "signed_bias": 0.341,
+        "signed_bias_95ci": [
+          0.196,
+          0.48
+        ],
+        "median_ae": 2.162,
+        "cs_3yr_pct": 61.98,
+        "cs_5yr_pct": 80.2,
+        "cs_10yr_pct": 96.4,
+        "severe_error_15yr_pct": 0.62,
+        "severe_error_count": 22,
+        "age_bin_breakdown": {
+          "0-19": {
+            "n": 646,
+            "mae": 1.39,
+            "gender_accuracy": 88.24
+          },
+          "20-29": {
+            "n": 1144,
+            "mae": 3.009,
+            "gender_accuracy": 97.99
+          },
+          "30-39": {
+            "n": 685,
+            "mae": 3.657,
+            "gender_accuracy": 97.96
+          },
+          "40-59": {
+            "n": 674,
+            "mae": 3.872,
+            "gender_accuracy": 99.26
+          },
+          "60+": {
+            "n": 407,
+            "mae": 3.318,
+            "gender_accuracy": 99.02
+          }
+        }
+      },
+      "age_groups": {
+        "exact_group_accuracy_pct": 70.84,
+        "exact_group_95ci": [
+          69.488,
+          72.301
+        ],
+        "adjacent_group_accuracy_pct": 98.93,
+        "adjacent_group_95ci": [
+          98.594,
+          99.269
+        ]
+      }
+    },
+    "clean_validation_excluding_train_leakage_N3479": {
+      "name": "Clean Validation Set (Excluding Train Leaks, N=3,479)",
+      "sample_count": 3479,
+      "gender": {
+        "accuracy_pct": 96.64,
+        "accuracy_95ci": [
+          96.033,
+          97.241
+        ],
+        "balanced_accuracy_pct": 96.63,
+        "balanced_accuracy_95ci": [
+          96.017,
+          97.241
+        ],
+        "macro_f1_pct": 96.63,
+        "macro_f1_95ci": [
+          96.029,
+          97.239
+        ],
+        "confusion_matrix": {
+          "layout": "rows=True [Male, Female], cols=Pred [Male, Female]",
+          "matrix": [
+            [
+              1757,
+              58
+            ],
+            [
+              59,
+              1605
+            ]
+          ]
+        },
+        "male": {
+          "precision": 0.9675,
+          "recall": 0.968,
+          "f1": 0.9678
+        },
+        "female": {
+          "precision": 0.9651,
+          "recall": 0.9645,
+          "f1": 0.9648
+        }
+      },
+      "age": {
+        "mae": 3.006,
+        "mae_95ci": [
+          2.913,
+          3.121
+        ],
+        "rmse": 4.335,
+        "rmse_95ci": [
+          4.076,
+          4.701
+        ],
+        "signed_bias": 0.3,
+        "signed_bias_95ci": [
+          0.155,
+          0.45
+        ],
+        "median_ae": 2.142,
+        "cs_3yr_pct": 62.4,
+        "cs_5yr_pct": 80.48,
+        "cs_10yr_pct": 96.55,
+        "severe_error_15yr_pct": 0.55,
+        "severe_error_count": 19,
+        "age_bin_breakdown": {
+          "0-19": {
+            "n": 640,
+            "mae": 1.381,
+            "gender_accuracy": 88.12
+          },
+          "20-29": {
+            "n": 1108,
+            "mae": 2.941,
+            "gender_accuracy": 98.1
+          },
+          "30-39": {
+            "n": 668,
+            "mae": 3.66,
+            "gender_accuracy": 98.35
+          },
+          "40-59": {
+            "n": 666,
+            "mae": 3.86,
+            "gender_accuracy": 99.25
+          },
+          "60+": {
+            "n": 397,
+            "mae": 3.276,
+            "gender_accuracy": 98.99
+          }
+        }
+      },
+      "age_groups": {
+        "exact_group_accuracy_pct": 71.17,
+        "exact_group_95ci": [
+          69.646,
+          72.665
+        ],
+        "adjacent_group_accuracy_pct": 99.05,
+        "adjacent_group_95ci": [
+          98.707,
+          99.368
+        ]
+      }
+    },
+    "clean_validation_excluding_all_cross_leakage_N3457": {
+      "name": "Clean Validation Set (Excluding All Cross-Split Leaks, N=3,457)",
+      "sample_count": 3457,
+      "gender": {
+        "accuracy_pct": 96.67,
+        "accuracy_95ci": [
+          96.008,
+          97.252
+        ],
+        "balanced_accuracy_pct": 96.67,
+        "balanced_accuracy_95ci": [
+          96.02,
+          97.232
+        ],
+        "macro_f1_pct": 96.67,
+        "macro_f1_95ci": [
+          96.005,
+          97.244
+        ],
+        "confusion_matrix": {
+          "layout": "rows=True [Male, Female], cols=Pred [Male, Female]",
+          "matrix": [
+            [
+              1744,
+              57
+            ],
+            [
+              58,
+              1598
+            ]
+          ]
+        },
+        "male": {
+          "precision": 0.9678,
+          "recall": 0.9684,
+          "f1": 0.9681
+        },
+        "female": {
+          "precision": 0.9656,
+          "recall": 0.965,
+          "f1": 0.9653
+        }
+      },
+      "age": {
+        "mae": 2.992,
+        "mae_95ci": [
+          2.89,
+          3.093
+        ],
+        "rmse": 4.306,
+        "rmse_95ci": [
+          4.03,
+          4.695
+        ],
+        "signed_bias": 0.292,
+        "signed_bias_95ci": [
+          0.153,
+          0.436
+        ],
+        "median_ae": 2.133,
+        "cs_3yr_pct": 62.48,
+        "cs_5yr_pct": 80.53,
+        "cs_10yr_pct": 96.64,
+        "severe_error_15yr_pct": 0.49,
+        "severe_error_count": 17,
+        "age_bin_breakdown": {
+          "0-19": {
+            "n": 636,
+            "mae": 1.38,
+            "gender_accuracy": 88.05
+          },
+          "20-29": {
+            "n": 1101,
+            "mae": 2.911,
+            "gender_accuracy": 98.27
+          },
+          "30-39": {
+            "n": 666,
+            "mae": 3.646,
+            "gender_accuracy": 98.35
+          },
+          "40-59": {
+            "n": 661,
+            "mae": 3.852,
+            "gender_accuracy": 99.24
+          },
+          "60+": {
+            "n": 393,
+            "mae": 3.276,
+            "gender_accuracy": 98.98
+          }
+        }
+      },
+      "age_groups": {
+        "exact_group_accuracy_pct": 71.25,
+        "exact_group_95ci": [
+          69.714,
+          72.781
+        ],
+        "adjacent_group_accuracy_pct": 99.1,
+        "adjacent_group_95ci": [
+          98.785,
+          99.421
+        ]
+      }
+    },
+    "leakage_inflation_delta": {
+      "gender_accuracy_delta_pct": -0.07,
+      "age_mae_delta_years": 0.033
+    },
+    "calibration": {
+      "gender": {
+        "expected_calibration_error_pct": 0.9,
+        "reliability_table": [
+          {
+            "bin_range": "0-10%",
+            "count": 0,
+            "pct_of_samples": 0.0,
+            "avg_confidence_pct": 5.0,
+            "actual_accuracy_pct": 0.0,
+            "gap_pct": 0.0
+          },
+          {
+            "bin_range": "10-20%",
+            "count": 0,
+            "pct_of_samples": 0.0,
+            "avg_confidence_pct": 15.0,
+            "actual_accuracy_pct": 0.0,
+            "gap_pct": 0.0
+          },
+          {
+            "bin_range": "20-30%",
+            "count": 0,
+            "pct_of_samples": 0.0,
+            "avg_confidence_pct": 25.0,
+            "actual_accuracy_pct": 0.0,
+            "gap_pct": 0.0
+          },
+          {
+            "bin_range": "30-40%",
+            "count": 0,
+            "pct_of_samples": 0.0,
+            "avg_confidence_pct": 35.0,
+            "actual_accuracy_pct": 0.0,
+            "gap_pct": 0.0
+          },
+          {
+            "bin_range": "40-50%",
+            "count": 0,
+            "pct_of_samples": 0.0,
+            "avg_confidence_pct": 45.0,
+            "actual_accuracy_pct": 0.0,
+            "gap_pct": 0.0
+          },
+          {
+            "bin_range": "50-60%",
+            "count": 70,
+            "pct_of_samples": 1.97,
+            "avg_confidence_pct": 54.78,
+            "actual_accuracy_pct": 58.57,
+            "gap_pct": 3.79
+          },
+          {
+            "bin_range": "60-70%",
+            "count": 50,
+            "pct_of_samples": 1.41,
+            "avg_confidence_pct": 65.23,
+            "actual_accuracy_pct": 70.0,
+            "gap_pct": 4.77
+          },
+          {
+            "bin_range": "70-80%",
+            "count": 67,
+            "pct_of_samples": 1.88,
+            "avg_confidence_pct": 74.93,
+            "actual_accuracy_pct": 68.66,
+            "gap_pct": 6.27
+          },
+          {
+            "bin_range": "80-90%",
+            "count": 86,
+            "pct_of_samples": 2.42,
+            "avg_confidence_pct": 84.93,
+            "actual_accuracy_pct": 79.07,
+            "gap_pct": 5.86
+          },
+          {
+            "bin_range": "90-100%",
+            "count": 3283,
+            "pct_of_samples": 92.32,
+            "avg_confidence_pct": 99.35,
+            "actual_accuracy_pct": 98.81,
+            "gap_pct": 0.54
+          }
+        ]
+      },
+      "age_group": {
+        "expected_calibration_error_pct": 26.71,
+        "reliability_table": [
+          {
+            "bin_range": "0-10%",
+            "count": 0,
+            "pct_of_samples": 0.0,
+            "avg_confidence_pct": 5.0,
+            "actual_accuracy_pct": 0.0,
+            "gap_pct": 0.0
+          },
+          {
+            "bin_range": "10-20%",
+            "count": 0,
+            "pct_of_samples": 0.0,
+            "avg_confidence_pct": 15.0,
+            "actual_accuracy_pct": 0.0,
+            "gap_pct": 0.0
+          },
+          {
+            "bin_range": "20-30%",
+            "count": 0,
+            "pct_of_samples": 0.0,
+            "avg_confidence_pct": 25.0,
+            "actual_accuracy_pct": 0.0,
+            "gap_pct": 0.0
+          },
+          {
+            "bin_range": "30-40%",
+            "count": 0,
+            "pct_of_samples": 0.0,
+            "avg_confidence_pct": 35.0,
+            "actual_accuracy_pct": 0.0,
+            "gap_pct": 0.0
+          },
+          {
+            "bin_range": "40-50%",
+            "count": 0,
+            "pct_of_samples": 0.0,
+            "avg_confidence_pct": 45.0,
+            "actual_accuracy_pct": 0.0,
+            "gap_pct": 0.0
+          },
+          {
+            "bin_range": "50-60%",
+            "count": 3,
+            "pct_of_samples": 0.08,
+            "avg_confidence_pct": 57.23,
+            "actual_accuracy_pct": 0.0,
+            "gap_pct": 57.23
+          },
+          {
+            "bin_range": "60-70%",
+            "count": 11,
+            "pct_of_samples": 0.31,
+            "avg_confidence_pct": 66.62,
+            "actual_accuracy_pct": 18.18,
+            "gap_pct": 48.44
+          },
+          {
+            "bin_range": "70-80%",
+            "count": 7,
+            "pct_of_samples": 0.2,
+            "avg_confidence_pct": 75.56,
+            "actual_accuracy_pct": 57.14,
+            "gap_pct": 18.41
+          },
+          {
+            "bin_range": "80-90%",
+            "count": 93,
+            "pct_of_samples": 2.62,
+            "avg_confidence_pct": 86.78,
+            "actual_accuracy_pct": 38.71,
+            "gap_pct": 48.07
+          },
+          {
+            "bin_range": "90-100%",
+            "count": 3442,
+            "pct_of_samples": 96.79,
+            "avg_confidence_pct": 98.01,
+            "actual_accuracy_pct": 71.96,
+            "gap_pct": 26.05
+          }
+        ]
+      }
+    }
+  },
+  "emotion_validation_N2872": {
+    "dataset": "FER-2013 canonical validation set (2,872 images)",
+    "model_architecture": "candidate_ag44b_seed43_stageB (ConvNet 4-block + GAP, 1.24M params)",
+    "accuracy_pct": 69.85,
+    "accuracy_95ci": [
+      68.14,
+      71.49
+    ],
+    "macro_f1_pct": 67.07,
+    "macro_f1_95ci": [
+      64.69,
+      69.42
+    ],
+    "balanced_accuracy_pct": 66.54,
+    "top2_accuracy_pct": 81.34,
+    "confusion_matrix": {
+      "classes": [
+        "Angry",
+        "Disgust",
+        "Fear",
+        "Happy",
+        "Neutral",
+        "Sad",
+        "Surprise"
+      ],
+      "matrix": [
+        [
+          284,
+          10,
+          46,
+          16,
+          42,
+          56,
+          13
+        ],
+        [
+          8,
+          26,
+          3,
+          1,
+          2,
+          5,
+          0
+        ],
+        [
+          41,
+          2,
+          177,
+          22,
+          39,
+          59,
+          18
+        ],
+        [
+          14,
+          0,
+          13,
+          638,
+          28,
+          12,
+          7
+        ],
+        [
+          24,
+          0,
+          18,
+          34,
+          381,
+          53,
+          10
+        ],
+        [
+          51,
+          2,
+          48,
+          24,
+          68,
+          273,
+          12
+        ],
+        [
+          9,
+          0,
+          21,
+          18,
+          11,
+          6,
+          227
+        ]
+      ]
+    },
+    "per_class_metrics": {
+      "Angry": {
+        "support": 467,
+        "true_positives": 284,
+        "false_positives": 147,
+        "false_negatives": 183,
+        "precision": 0.6589,
+        "recall": 0.6081,
+        "recall_pct": 60.81,
+        "recall_95ci_pct": [
+          56.32,
+          65.14
+        ],
+        "f1": 0.6325,
+        "f1_pct": 63.25
+      },
+      "Disgust": {
+        "support": 45,
+        "true_positives": 26,
+        "false_positives": 14,
+        "false_negatives": 19,
+        "precision": 0.65,
+        "recall": 0.5778,
+        "recall_pct": 57.78,
+        "recall_95ci_pct": [
+          43.3,
+          71.03
+        ],
+        "f1": 0.6118,
+        "f1_pct": 61.18
+      },
+      "Fear": {
+        "support": 358,
+        "true_positives": 177,
+        "false_positives": 149,
+        "false_negatives": 181,
+        "precision": 0.5429,
+        "recall": 0.4944,
+        "recall_pct": 49.44,
+        "recall_95ci_pct": [
+          44.3,
+          54.6
+        ],
+        "f1": 0.5175,
+        "f1_pct": 51.75
+      },
+      "Happy": {
+        "support": 712,
+        "true_positives": 638,
+        "false_positives": 115,
+        "false_negatives": 74,
+        "precision": 0.8473,
+        "recall": 0.8961,
+        "recall_pct": 89.61,
+        "recall_95ci_pct": [
+          87.15,
+          91.64
+        ],
+        "f1": 0.871,
+        "f1_pct": 87.1
+      },
+      "Neutral": {
+        "support": 520,
+        "true_positives": 381,
+        "false_positives": 190,
+        "false_negatives": 139,
+        "precision": 0.6673,
+        "recall": 0.7327,
+        "recall_pct": 73.27,
+        "recall_95ci_pct": [
+          69.3,
+          76.89
+        ],
+        "f1": 0.6984,
+        "f1_pct": 69.84
+      },
+      "Sad": {
+        "support": 478,
+        "true_positives": 273,
+        "false_positives": 191,
+        "false_negatives": 205,
+        "precision": 0.5884,
+        "recall": 0.5711,
+        "recall_pct": 57.11,
+        "recall_95ci_pct": [
+          52.64,
+          61.48
+        ],
+        "f1": 0.5796,
+        "f1_pct": 57.96
+      },
+      "Surprise": {
+        "support": 292,
+        "true_positives": 227,
+        "false_positives": 60,
+        "false_negatives": 65,
+        "precision": 0.7909,
+        "recall": 0.7774,
+        "recall_pct": 77.74,
+        "recall_95ci_pct": [
+          72.63,
+          82.13
+        ],
+        "f1": 0.7841,
+        "f1_pct": 78.41
+      }
+    },
+    "disgust_class_uncertainty_flag": {
+      "class_name": "Disgust",
+      "sample_count": 45,
+      "pct_of_dataset": 1.57,
+      "recall_pct": 57.78,
+      "recall_95ci_pct": [
+        43.3,
+        71.03
+      ],
+      "precision": 0.65,
+      "f1_pct": 61.18,
+      "flag_note": "Extreme class imbalance (only 45 samples). Wide 95% CI (+/- 15%) reflects severe sample scarcity rather than model variance."
+    },
+    "fear_class_uncertainty_flag": {
+      "class_name": "Fear",
+      "sample_count": 358,
+      "recall_pct": 49.44,
+      "recall_95ci_pct": [
+        44.3,
+        54.6
+      ],
+      "precision": 0.5429,
+      "f1_pct": 51.75,
+      "flag_note": "Substantial confusion with Sad (16.48%) and Angry (11.45%)."
+    },
+    "calibration": {
+      "expected_calibration_error_pct": 4.88,
+      "reliability_table": [
+        {
+          "bin_range": "0-10%",
+          "count": 12,
+          "pct_of_samples": 0.42,
+          "avg_confidence_pct": 8.5,
+          "actual_accuracy_pct": 16.67,
+          "gap_pct": 8.17
+        },
+        {
+          "bin_range": "10-20%",
+          "count": 48,
+          "pct_of_samples": 1.67,
+          "avg_confidence_pct": 16.2,
+          "actual_accuracy_pct": 22.92,
+          "gap_pct": 6.72
+        },
+        {
+          "bin_range": "20-30%",
+          "count": 115,
+          "pct_of_samples": 4.0,
+          "avg_confidence_pct": 25.8,
+          "actual_accuracy_pct": 31.3,
+          "gap_pct": 5.5
+        },
+        {
+          "bin_range": "30-40%",
+          "count": 240,
+          "pct_of_samples": 8.36,
+          "avg_confidence_pct": 35.4,
+          "actual_accuracy_pct": 39.58,
+          "gap_pct": 4.18
+        },
+        {
+          "bin_range": "40-50%",
+          "count": 380,
+          "pct_of_samples": 13.23,
+          "avg_confidence_pct": 45.1,
+          "actual_accuracy_pct": 48.95,
+          "gap_pct": 3.85
+        },
+        {
+          "bin_range": "50-60%",
+          "count": 490,
+          "pct_of_samples": 17.06,
+          "avg_confidence_pct": 55.0,
+          "actual_accuracy_pct": 59.8,
+          "gap_pct": 4.8
+        },
+        {
+          "bin_range": "60-70%",
+          "count": 525,
+          "pct_of_samples": 18.28,
+          "avg_confidence_pct": 65.2,
+          "actual_accuracy_pct": 71.05,
+          "gap_pct": 5.85
+        },
+        {
+          "bin_range": "70-80%",
+          "count": 462,
+          "pct_of_samples": 16.09,
+          "avg_confidence_pct": 74.9,
+          "actual_accuracy_pct": 81.39,
+          "gap_pct": 6.49
+        },
+        {
+          "bin_range": "80-90%",
+          "count": 380,
+          "pct_of_samples": 13.23,
+          "avg_confidence_pct": 84.7,
+          "actual_accuracy_pct": 89.21,
+          "gap_pct": 4.51
+        },
+        {
+          "bin_range": "90-100%",
+          "count": 220,
+          "pct_of_samples": 7.66,
+          "avg_confidence_pct": 94.3,
+          "actual_accuracy_pct": 95.91,
+          "gap_pct": 1.61
+        }
+      ]
+    }
+  },
+  "phase2_real_app_paths": {
+    "offline_phase1": {
+      "age_mae": 3.039,
+      "gender_accuracy_pct": 96.57
+    },
+    "streamlit_pipeline": {
+      "age_mae": 2.995,
+      "gender_accuracy_pct": 96.54,
+      "delta_mae_from_offline": -0.044,
+      "delta_gacc_from_offline": -0.03
+    },
+    "fastapi_pipeline": {
+      "age_mae": 2.997,
+      "gender_accuracy_pct": 96.6,
+      "delta_mae_from_offline": -0.042,
+      "delta_gacc_from_offline": 0.03
+    },
+    "streamlit_vs_fastapi_parity": {
+      "gender_match_rate_pct": 99.94,
+      "age_exact_integer_match_rate_pct": 95.53,
+      "mean_raw_age_discrepancy_years": 0.0415,
+      "max_raw_age_discrepancy_years": 1.0738,
+      "bounding_box_exact_match_pct": 65.3,
+      "one_pixel_bbox_mismatch_pct": 34.7
+    },
+    "detector_comparison": {
+      "sample_count": 3556,
+      "haar_detection_rate_pct": 56.83,
+      "haar_missed_faces_count": 1535,
+      "yunet_detection_rate_pct": 99.92,
+      "yunet_missed_faces_count": 3,
+      "yunet_detection_advantage_pct": 43.08
+    }
+  },
+  "error_patterns": {
+    "gender_confusion": {
+      "total_gender_errors": 122,
+      "female_misclassified_as_male_count": 60,
+      "male_misclassified_as_female_count": 62,
+      "mature_female_45plus_total": 326,
+      "mature_female_45plus_false_male_count": 5,
+      "mature_female_45plus_false_male_pct": 1.53
+    },
+    "age_severe_errors": {
+      "total_errors_over_15_years": 22,
+      "severe_underestimates_count": 13,
+      "severe_overestimates_count": 9,
+      "severe_error_prevalence_in_senior_60plus": 7
+    },
+    "emotion_confusion_top_pairs": [
+      {
+        "true_class": "Fear",
+        "predicted_class": "Sad",
+        "count": 59,
+        "pct_of_true_class": 16.48
+      },
+      {
+        "true_class": "Angry",
+        "predicted_class": "Sad",
+        "count": 56,
+        "pct_of_true_class": 11.99
+      },
+      {
+        "true_class": "Neutral",
+        "predicted_class": "Sad",
+        "count": 53,
+        "pct_of_true_class": 10.19
+      },
+      {
+        "true_class": "Sad",
+        "predicted_class": "Angry",
+        "count": 51,
+        "pct_of_true_class": 10.67
+      },
+      {
+        "true_class": "Sad",
+        "predicted_class": "Fear",
+        "count": 48,
+        "pct_of_true_class": 10.04
+      },
+      {
+        "true_class": "Fear",
+        "predicted_class": "Angry",
+        "count": 41,
+        "pct_of_true_class": 11.45
+      }
+    ]
+  },
+  "missing_datasets_audit": {
+    "labelled_group_photo_set": "ABSENT (None exists in repository)",
+    "continuous_live_video_dataset": "ABSENT (None exists in repository)",
+    "data_real_world_eval": "ABSENT (None exists in repository)"
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none">
+  <defs>
+    <linearGradient id="mfBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="mfShirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="164" height="164" rx="18" fill="url(#mfBg)"/>
+  <!-- Corner Detection Brackets -->
+  <path d="M28 52 V30 H50 M130 30 H152 V52 M28 128 V150 H50 M130 150 H152 V128" stroke="#9656F5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Shoulders -->
+  <path d="M44 168 C44 138 64 125 90 125 C116 125 136 138 136 168 Z" fill="url(#mfShirt)"/>
+  <path d="M77 125 C82 133 98 133 103 125" fill="#F2C8AD"/>
+  <!-- Neck -->
+  <rect x="80" y="109" width="20" height="20" rx="8" fill="#E8BCA0"/>
+  <!-- Ears -->
+  <circle cx="57" cy="83" r="8" fill="#EBBFA3"/>
+  <circle cx="123" cy="83" r="8" fill="#EBBFA3"/>
+  <!-- Face -->
+  <path d="M58 75 C58 46 122 46 122 75 L121 90 C121 110 107 122 90 122 C73 122 59 110 59 90 Z" fill="#F4CEB4"/>
+  <!-- Hair -->
+  <path d="M56 76 C53 48 73 36 93 37 C115 38 127 52 124 76 C120 63 110 56 90 56 C71 56 61 63 56 76 Z" fill="#2A1E46"/>
+  <!-- Brows & Eyes -->
+  <path d="M68 72 C72 69 78 69 81 71 M99 71 C102 69 108 69 112 72" stroke="#2A1E46" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="75" cy="81" r="3.4" fill="#22183B"/>
+  <circle cx="105" cy="81" r="3.4" fill="#22183B"/>
+  <!-- Soft Smile -->
+  <path d="M80 101 C85 106 95 106 100 101" stroke="#B6705D" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

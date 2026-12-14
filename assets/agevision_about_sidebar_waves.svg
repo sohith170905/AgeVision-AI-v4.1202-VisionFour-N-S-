@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="abSbWave1" x1="0%" y1="90%" x2="100%" y2="10%">
+      <stop offset="0%" stop-color="#8E42ED" stop-opacity="0.48"/>
+      <stop offset="52%" stop-color="#6026B8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#28134D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="abSbWave2" x1="0%" y1="100%" x2="95%" y2="25%">
+      <stop offset="0%" stop-color="#B072FA" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#6D2FD0" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1C103B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M 0 112 C 62 72, 132 76, 194 128 C 242 168, 282 212, 320 260 L 0 260 Z" fill="url(#abSbWave1)"/>
+  <path d="M 0 158 C 56 132, 114 146, 164 188 C 204 221, 232 242, 272 260 L 0 260 Z" fill="url(#abSbWave2)"/>
+</svg>

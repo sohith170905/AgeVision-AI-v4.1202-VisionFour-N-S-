@@ -1,0 +1,106 @@
+{
+  "benchmark": "baseline_webrtc",
+  "duration_s": 60.41,
+  "camera_target_fps": 15.0,
+  "frames_produced": 901,
+  "results_displayed": 645,
+  "displayed_fps": 10.68,
+  "end_to_end_true_ms": {
+    "p50": 146.98,
+    "p95": 15962.85,
+    "mean": 2993.45,
+    "max": 19229.28
+  },
+  "frame_roundtrip_ms": {
+    "p50": 127.39,
+    "p95": 272.34,
+    "mean": 138.17
+  },
+  "drift_check_ms": {
+    "first_quarter_p95": 209.57,
+    "last_quarter_p95": 17769.47
+  },
+  "queue_depth": {
+    "mean_dropped_per_cycle": 0.78,
+    "max_dropped_per_cycle": 8
+  },
+  "cpu": {
+    "process_cpu_seconds": 191.3,
+    "avg_machine_cpu_pct": 19.8,
+    "avg_single_core_pct": 316.7
+  },
+  "memory_mb": {
+    "start_rss": 195.2,
+    "end_rss": 1961.0,
+    "peak_rss": 1969.0,
+    "delta_rss": 1765.8
+  },
+  "stages": {
+    "capture_encode_ms": {
+      "p50": 32.31,
+      "p95": 52.22,
+      "mean": 32.43,
+      "last": 38.56
+    },
+    "network_ms": {
+      "p50": 32.31,
+      "p95": 52.22,
+      "mean": 32.43,
+      "last": 38.56
+    },
+    "decode_ms": {
+      "p50": 23.8,
+      "p95": 112.15,
+      "mean": 38.93,
+      "last": 102.51
+    },
+    "resize_ms": {
+      "p50": 6.35,
+      "p95": 9.54,
+      "mean": 6.37,
+      "last": 8.17
+    },
+    "detect_ms": {
+      "p50": 0.96,
+      "p95": 41.72,
+      "mean": 5.45,
+      "last": 43.4
+    },
+    "age_gender_ms": {
+      "p50": 1358.36,
+      "p95": 8221.35,
+      "mean": 3732.57,
+      "last": 1320.11
+    },
+    "emotion_ms": {
+      "p50": 0.0,
+      "p95": 0.0,
+      "mean": 0.0,
+      "last": 0.0
+    },
+    "serialize_ms": {
+      "p50": 0.66,
+      "p95": 24.4,
+      "mean": 10.81,
+      "last": 0.66
+    },
+    "response_ms": {
+      "p50": 10.18,
+      "p95": 18.53,
+      "mean": 11.1,
+      "last": 12.84
+    },
+    "render_ms": {
+      "p50": 12.86,
+      "p95": 26.48,
+      "mean": 15.46,
+      "last": 21.16
+    },
+    "end_to_end_ms": {
+      "p50": 2314.0,
+      "p95": 17179.42,
+      "mean": 6329.52,
+      "last": 2831.18
+    }
+  }
+}

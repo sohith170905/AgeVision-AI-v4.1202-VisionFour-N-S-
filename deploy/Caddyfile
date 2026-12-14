@@ -1,0 +1,38 @@
+# AgeVision AI — Free HTTPS Reverse Proxy Configuration (Caddy v2)
+# Cost: INR 0 (Automatic Let's Encrypt TLS 1.2/1.3 + WebSocket support)
+# Replace agevision.example.com with your free domain / DuckDNS / Nip.io hostname.
+
+agevision.example.com {
+    encode gzip zstd
+
+    # Maximum body size slightly above the 16 MB upload cap
+    request_body {
+        max_size 18MB
+    }
+
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        X-Content-Type-Options "nosniff"
+        X-Frame-Options "SAMEORIGIN"
+        Referrer-Policy "strict-origin-when-cross-origin"
+        Permissions-Policy "camera=(self), microphone=(), geolocation=(), payment=(), usb=()"
+        Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' blob: mediastream:; connect-src 'self' ws: wss: https: data: blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://accounts.google.com; frame-src 'self' blob:; frame-ancestors 'self'; upgrade-insecure-requests"
+        -Server
+    }
+
+    # Optional FastAPI endpoints (comment out if API is internal-only)
+    handle /api/* {
+        reverse_proxy 127.0.0.1:8000 {
+            header_up X-Forwarded-Proto {scheme}
+            header_up X-Real-IP {remote_host}
+        }
+    }
+
+    # Main Streamlit application + /_stcore/stream WebSockets + /_agevision/* live endpoints
+    handle {
+        reverse_proxy 127.0.0.1:8501 {
+            header_up X-Forwarded-Proto {scheme}
+            header_up X-Real-IP {remote_host}
+        }
+    }
+}

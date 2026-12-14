@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="heroCardBaseLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="56%" stop-color="#FAF7FF"/>
+      <stop offset="100%" stop-color="#F1E8FE"/>
+    </linearGradient>
+    <linearGradient id="heroWaveSweep1" x1="25%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EAE0FE" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#DECFFD" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#CFBAFC" stop-opacity="0.90"/>
+    </linearGradient>
+    <linearGradient id="heroWaveSweep2" x1="40%" y1="100%" x2="100%" y2="15%">
+      <stop offset="0%" stop-color="#E4D6FE" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#D6C2FD" stop-opacity="0.70"/>
+      <stop offset="100%" stop-color="#C8AEFA" stop-opacity="0.82"/>
+    </linearGradient>
+    <radialGradient id="heroSoftHighlight" cx="80%" cy="55%" r="36%">
+      <stop offset="0%" stop-color="#E7DCFE" stop-opacity="0.74"/>
+      <stop offset="100%" stop-color="#FAF7FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="260" fill="url(#heroCardBaseLight)"/>
+  <rect width="1200" height="260" fill="url(#heroSoftHighlight)"/>
+  <path d="M 520 260 C 660 218, 765 135, 920 88 C 1035 53, 1130 50, 1200 28 L 1200 260 Z" fill="url(#heroWaveSweep1)"/>
+  <path d="M 670 260 C 795 220, 895 152, 1025 112 C 1105 87, 1160 80, 1200 62 L 1200 260 Z" fill="url(#heroWaveSweep2)"/>
+</svg>

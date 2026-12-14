@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="top-wave" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#52258E" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#26183D" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="wave-back" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A2878" stop-opacity="0.10"/>
+      <stop offset="0.62" stop-color="#6635A8" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#8B4CE4" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="wave-front" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#332044" stop-opacity="0.06"/>
+      <stop offset="0.55" stop-color="#5A2D91" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7840C2" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="wave-edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8D52D6" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#A36BEE" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#B281F4" stop-opacity="0.24"/>
+    </linearGradient>
+  </defs>
+  <path d="M1195 0C1320 76 1420 89 1600 72V0Z" fill="url(#top-wave)"/>
+  <path d="M440 1000C620 914 733 852 887 865c173 15 247 91 389 47 111-34 209-129 324-167v255Z" fill="url(#wave-back)"/>
+  <path d="M580 1000c169-73 292-58 426-87 170-37 318-128 594-129v216Z" fill="url(#wave-front)"/>
+  <path d="M560 970c224-92 316-62 473-91 201-38 340-118 567-126" fill="none" stroke="url(#wave-edge)" stroke-width="2"/>
+</svg>

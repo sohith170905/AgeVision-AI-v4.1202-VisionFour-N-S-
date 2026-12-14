@@ -1,0 +1,32 @@
+{
+  "models/faceage_dino_fp32.onnx": {
+    "path": "models/faceage_dino_fp32.onnx",
+    "size": 1219158136,
+    "sha256": "B0FEFB4473978DAE8128803D4577DE2586F974198991F2C6252A5609DFFB3233"
+  },
+  "models/emotion/emotion_model.keras": {
+    "path": "models/emotion/emotion_model.keras",
+    "size": 5116389,
+    "sha256": "D1EF71D7A88D3C010ACAEBB175A8EA88EF04A9250BFDEE0908FE47D6ED58FE0B"
+  },
+  "models/face_detection_yunet_2023mar.onnx": {
+    "path": "models/face_detection_yunet_2023mar.onnx",
+    "size": 232589,
+    "sha256": "8F2383E4DD3CFBB4553EA8718107FC0423210DC964F9F4280604804ED2552FA4"
+  },
+  "models/emotion/expression_classes.json": {
+    "path": "models/emotion/expression_classes.json",
+    "size": 132,
+    "sha256": "D743888CA8CB8C7EEF33EF027922E6C05942E4424B5670AFCE627E77AB2700FB"
+  },
+  "config/model_registry.json": {
+    "path": "config/model_registry.json",
+    "size": 3886,
+    "sha256": "15FDE5F914A11FF7CF135AA3224DB02AC8923E316B4479BC942DA7BF84AD790C"
+  },
+  "results/dataset_split.npz": {
+    "path": "results/dataset_split.npz",
+    "size": 95594,
+    "sha256": "3DA27A2B29FD9BC598494D9806EAC68C2B16AD52EFAE607F574EF9C4F98F3FEB"
+  }
+}

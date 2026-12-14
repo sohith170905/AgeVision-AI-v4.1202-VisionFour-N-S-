@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sbWaveBackLight" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DDD0FD" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#EAE1FE" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#F6F2FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sbWaveFrontLight" x1="0%" y1="100%" x2="90%" y2="25%">
+      <stop offset="0%" stop-color="#D3C0FC" stop-opacity="0.78"/>
+      <stop offset="65%" stop-color="#E6DAFE" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FAF8FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M 0 118 C 52 92, 118 96, 178 138 C 228 174, 272 212, 320 260 L 0 260 Z" fill="url(#sbWaveBackLight)"/>
+  <path d="M 0 165 C 48 148, 102 158, 152 192 C 194 221, 224 242, 265 260 L 0 260 Z" fill="url(#sbWaveFrontLight)"/>
+</svg>

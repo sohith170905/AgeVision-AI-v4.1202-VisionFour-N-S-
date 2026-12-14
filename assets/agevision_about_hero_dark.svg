@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210" fill="none">
+  <defs>
+    <linearGradient id="heroLapBgD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B399C"/>
+      <stop offset="100%" stop-color="#3E2573"/>
+    </linearGradient>
+    <linearGradient id="heroScreenD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#371968"/>
+      <stop offset="100%" stop-color="#1E0E3F"/>
+    </linearGradient>
+    <linearGradient id="heroBezelD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A2885"/>
+      <stop offset="100%" stop-color="#2D1658"/>
+    </linearGradient>
+    <linearGradient id="heroGearD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B074FC"/>
+      <stop offset="100%" stop-color="#7B35E5"/>
+    </linearGradient>
+    <linearGradient id="heroShirtD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9A72F8"/>
+      <stop offset="100%" stop-color="#6F41E4"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="220" cy="128" rx="168" ry="68" fill="#46267D" fill-opacity="0.34"/>
+  <circle cx="94" cy="76" r="24" fill="#3D226D" fill-opacity="0.48"/>
+  <rect x="64" y="138" width="46" height="30" rx="8" fill="#2A1A4A" stroke="#5D3A9D" stroke-width="1.5"/>
+  <path d="M74 150 H98 M74 158 H90" stroke="#A679F4" stroke-width="3" stroke-linecap="round"/>
+
+  <rect x="116" y="24" width="206" height="142" rx="13" fill="url(#heroBezelD)" stroke="#6843AD" stroke-width="1"/>
+  <rect x="125" y="33" width="188" height="122" rx="8" fill="url(#heroScreenD)"/>
+
+  <rect x="134" y="42" width="102" height="104" rx="7" fill="#2A1354" stroke="#5A369B" stroke-width="1"/>
+  <path d="M148 64 V54 H158 M212 54 H222 V64 M148 122 V132 H158 M212 132 H222 V122" stroke="#C39AF8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M161 144 C161 128 171 121 185 121 C199 121 209 128 209 144 Z" fill="url(#heroShirtD)"/>
+  <rect x="179" y="110" width="12" height="15" rx="5" fill="#E8BE9F"/>
+  <path d="M167 84 C167 68 203 68 203 84 L203 94 C203 108 195 116 185 116 C175 116 167 108 167 94 Z" fill="#F2CCB0"/>
+  <path d="M166 84 C165 65 205 63 205 84 C205 74 196 71 185 71 C174 71 168 75 166 84 Z" fill="#23183A"/>
+  <circle cx="177" cy="91" r="2.2" fill="#201536"/>
+  <circle cx="193" cy="91" r="2.2" fill="#201536"/>
+  <path d="M179 102 C182 105 188 105 191 102" stroke="#A76857" stroke-width="2" stroke-linecap="round"/>
+
+  <rect x="244" y="42" width="60" height="48" rx="6" fill="#3D1F73" stroke="#6E46B8" stroke-width="1"/>
+  <rect x="252" y="52" width="24" height="5" rx="2.5" fill="#B58DF7"/>
+  <rect x="252" y="63" width="42" height="6" rx="3" fill="#EFE7FE"/>
+  <rect x="252" y="75" width="32" height="5" rx="2.5" fill="#8C5CE4"/>
+
+  <rect x="244" y="96" width="60" height="50" rx="6" fill="#3D1F73" stroke="#6E46B8" stroke-width="1"/>
+  <rect x="252" y="106" width="36" height="5" rx="2.5" fill="#B58DF7"/>
+  <rect x="252" y="117" width="42" height="6" rx="3" fill="#EFE7FE"/>
+  <rect x="252" y="129" width="26" height="5" rx="2.5" fill="#8C5CE4"/>
+
+  <path d="M90 166 H348 L358 182 C359 186 356 189 351 189 H87 C82 189 79 186 80 182 Z" fill="url(#heroLapBgD)" stroke="#754CC2" stroke-width="1.2"/>
+  <rect x="190" y="170" width="58" height="4" rx="2" fill="#B792F7" fill-opacity="0.65"/>
+
+  <g transform="translate(342, 152)">
+    <circle cx="0" cy="0" r="32" fill="#502A8F" fill-opacity="0.35"/>
+    <path d="M-7 -27 H7 L10 -20 L17 -17 L23 -20 L29 -12 L24 -5 L26 2 L32 6 L28 16 L21 15 L15 21 L17 28 L7 31 L2 25 H-5 L-11 30 L-20 25 L-17 18 L-22 12 L-29 12 L-30 2 L-23 -3 L-23 -10 L-28 -16 L-20 -24 L-14 -20 L-8 -22 Z" fill="url(#heroGearD)"/>
+    <circle cx="0" cy="2" r="10.5" fill="#231A37"/>
+  </g>
+</svg>

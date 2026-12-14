@@ -1,0 +1,98 @@
+{
+  "benchmark": "live_http_single_inflight",
+  "duration_s": 60.0,
+  "camera_target_fps": 15.0,
+  "frames_sent": 654,
+  "results_displayed": 654,
+  "timeouts": 0,
+  "displayed_fps": 10.9,
+  "cache_hit_rate_pct": 90.7,
+  "end_to_end_true_ms": {
+    "p50": 16.05,
+    "p95": 332.53,
+    "mean": 46.29,
+    "max": 376.68
+  },
+  "drift_check_ms": {
+    "first_quarter_p95": 301.84,
+    "last_quarter_p95": 355.83
+  },
+  "queue_depth": {
+    "max_in_flight": 1,
+    "mean_dropped_per_cycle": 0.0
+  },
+  "cpu": {
+    "server_pid": 29564,
+    "process_cpu_seconds": 556.95,
+    "avg_machine_cpu_pct": 58.0,
+    "avg_single_core_pct": 928.2
+  },
+  "memory_mb": {
+    "start_rss": 1816.6,
+    "end_rss": 1817.1,
+    "peak_rss": 1817.1,
+    "delta_rss": 0.6
+  },
+  "stages": {
+    "capture_encode_ms": {
+      "p50": 4.81,
+      "p95": 9.39,
+      "mean": 5.58,
+      "last": 5.88
+    },
+    "network_ms": {
+      "p50": 2.67,
+      "p95": 4.21,
+      "mean": 2.87,
+      "last": 3.28
+    },
+    "decode_ms": {
+      "p50": 0.35,
+      "p95": 0.6,
+      "mean": 0.38,
+      "last": 0.28
+    },
+    "resize_ms": {
+      "p50": 0.0,
+      "p95": 0.0,
+      "mean": 0.0,
+      "last": 0.0
+    },
+    "detect_ms": {
+      "p50": 7.38,
+      "p95": 11.84,
+      "mean": 8.07,
+      "last": 6.33
+    },
+    "age_gender_ms": {
+      "p50": 0.0,
+      "p95": 309.95,
+      "mean": 29.25,
+      "last": 0.0
+    },
+    "emotion_ms": {
+      "p50": 0.0,
+      "p95": 0.0,
+      "mean": 0.0,
+      "last": 0.0
+    },
+    "serialize_ms": {
+      "p50": 0.02,
+      "p95": 0.05,
+      "mean": 0.03,
+      "last": 0.01
+    },
+    "render_ms": {
+      "p50": 0.01,
+      "p95": 0.01,
+      "mean": 0.01,
+      "last": 0.01
+    },
+    "end_to_end_ms": {
+      "p50": 16.05,
+      "p95": 332.53,
+      "mean": 46.29,
+      "last": 15.87
+    }
+  }
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="topRightGlowLight" cx="84%" cy="10%" r="48%">
+      <stop offset="0%" stop-color="#D7C7FD" stop-opacity="0.78"/>
+      <stop offset="52%" stop-color="#EAE0FE" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#F7F5FC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bottomRightGlowLight" cx="88%" cy="94%" r="52%">
+      <stop offset="0%" stop-color="#CEB8FC" stop-opacity="0.82"/>
+      <stop offset="50%" stop-color="#E4D6FE" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#F7F5FC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bottomLeftGlowLight" cx="12%" cy="90%" r="36%">
+      <stop offset="0%" stop-color="#E0D1FD" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#EFE7FE" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#F7F5FC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topWaveGradLight" x1="35%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E3D4FF" stop-opacity="0.68"/>
+      <stop offset="55%" stop-color="#D5C1FE" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#C7B2FB" stop-opacity="0.74"/>
+    </linearGradient>
+    <linearGradient id="topWaveRimLight" x1="45%" y1="0%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#CBB3FC" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#B996FB" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#AA82F9" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="bottomWaveBackLight" x1="15%" y1="65%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EBE2FE" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#DCCBFE" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#CBB2FB" stop-opacity="0.90"/>
+    </linearGradient>
+    <linearGradient id="bottomWaveFrontLight" x1="40%" y1="70%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DFCEFE" stop-opacity="0.48"/>
+      <stop offset="60%" stop-color="#CEB6FC" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#BF9FF9" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#F7F5FC"/>
+  <rect width="1600" height="1000" fill="url(#topRightGlowLight)"/>
+  <rect width="1600" height="1000" fill="url(#bottomRightGlowLight)"/>
+  <rect width="1600" height="1000" fill="url(#bottomLeftGlowLight)"/>
+
+  <path d="M 880 -20 C 1030 70, 1180 185, 1345 190 C 1475 194, 1550 135, 1620 95 L 1620 -20 Z" fill="url(#topWaveGradLight)" opacity="0.64"/>
+  <path d="M 1015 -20 C 1150 58, 1280 135, 1435 128 C 1525 124, 1575 95, 1620 68 L 1620 -20 Z" fill="url(#topWaveGradLight)" opacity="0.70"/>
+  <path d="M 870 -10 C 1025 82, 1180 198, 1350 202 C 1480 205, 1555 142, 1620 102" fill="none" stroke="url(#topWaveRimLight)" stroke-width="2"/>
+
+  <path d="M -20 820 C 125 815, 255 865, 395 925 C 480 962, 565 988, 660 1015 L -20 1015 Z" fill="url(#bottomWaveBackLight)" opacity="0.52"/>
+
+  <path d="M 540 1015 C 745 948, 920 865, 1110 830 C 1295 795, 1455 765, 1620 695 L 1620 1015 Z" fill="url(#bottomWaveBackLight)" opacity="0.78"/>
+  <path d="M 760 1015 C 940 965, 1110 895, 1290 858 C 1435 828, 1535 792, 1620 755 L 1620 1015 Z" fill="url(#bottomWaveFrontLight)" opacity="0.74"/>
+  <path d="M 1030 1015 C 1185 980, 1335 935, 1475 895 C 1545 875, 1590 855, 1620 838 L 1620 1015 Z" fill="url(#bottomWaveFrontLight)" opacity="0.64"/>
+  <path d="M 530 1015 C 740 946, 920 862, 1112 828 C 1295 794, 1455 762, 1620 692" fill="none" stroke="#C5ADFA" stroke-width="1.6" stroke-opacity="0.50"/>
+</svg>
