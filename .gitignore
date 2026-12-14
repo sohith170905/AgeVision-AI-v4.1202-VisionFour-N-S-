@@ -11,7 +11,8 @@
 *.pfx
 
 # Runtime, database, and system artifacts
-logs/
+**/logs/*
+!deployment_optimization/logs/README.md
 *.log
 data/*.db
 data/*.db-*
